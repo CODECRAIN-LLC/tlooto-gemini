@@ -1,0 +1,33 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "tlooto",
+  "displayName": "tlooto",
+  "version": "1.0.0",
+  "description": "Research AI for your academic paper: cited answers from 500M+ academic papers and research sources, Research Editor for your manuscript, reference checks, AI Detector and AI Journal Finder.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Answer with cited papers: does remote work reduce employee turnover?",
+    "Save this draft to tlooto, add citations for every claim in the introduction, then give me the Word file.",
+    "Check this reference list against tlooto and fix what's wrong."
+  ],
+  "author": {
+    "name": "tlooto",
+    "email": "contact@tlooto.com",
+    "url": "https://tlooto.com"
+  },
+  "homepage": "https://tlooto.com/connect/guide?utm_source=gemini_extension&utm_medium=listing&utm_campaign=mcp_launch",
+  "repository": "https://github.com/CODECRAIN-LLC/tlooto-gemini",
+  "license": "MIT",
+  "keywords": [
+    "research",
+    "academic writing",
+    "academic papers",
+    "citations",
+    "references",
+    "literature review",
+    "research AI",
+    "manuscript",
+    "journals",
+    "AI detection"
+  ]
+}

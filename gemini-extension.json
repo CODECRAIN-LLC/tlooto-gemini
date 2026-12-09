@@ -1,0 +1,13 @@
+{
+  "name": "tlooto",
+  "version": "1.0.0",
+  "description": "Research AI for your academic paper: cited answers from 500M+ academic papers and research sources, Research Editor for your manuscript, reference checks, AI Detector and AI Journal Finder.",
+  "contextFileName": "rules/GEMINI.md",
+  "mcpServers": {
+    "tlooto": {
+      "type": "http",
+      "url": "https://tlooto.com/mcp",
+      "timeout": 600000
+    }
+  }
+}
